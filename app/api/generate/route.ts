@@ -41,7 +41,7 @@ Requirements:
 
 Analyze the screenshot carefully and generate the code:`;
 
-    const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
+    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
 
     const result = await model.generateContent([
       { inlineData: { mimeType: mediaType, data: base64Data } },
